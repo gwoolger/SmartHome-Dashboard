@@ -1,5 +1,6 @@
 # This code runs on the Pi to transmit data over the serial line for the ESP32 to display on the screen.
 
+# type: ignore
 import json
 import time
 import serial
