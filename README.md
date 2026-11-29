@@ -2,6 +2,7 @@
 
 This is a cheap Smarthome Controller and Dashboard. It originally was going to be something else. See [old README](old/README_old.md)
 
+It fits fully within a $65 budget. (again see [old README](old/README_old.md), as it was originally meant to be much more featured, but only got funding for $65, instead of the full $100 so had to adapt)
 
 ## Parts
 
@@ -15,4 +16,20 @@ It uses a 4.2" WeAct Epaper screen to show data whilst using minimal power and o
 
 ## BOM
 
-`Still to update`
+
+
+| Item | Description | Price ($) | Link |
+| :--- | :--- | :--- | :--- |
+| RPi 3b | Controlling Everything | 26.20 | [CeX](https://webuy.com) |
+| Shipping | CeX flat fee of £2.95 | 3.86 | |
+| | | | |
+| Micro SD Card | Storing the OS | 13.77 | [Amazon](https://amazon.co.uk) |
+| | | | |
+| Eink screen | Show data | 13.26 | [AliExpress](https://aliexpress.com) |
+| Shipping | was cheaper to buy a non choice screen + shipping than choice | 4.43 | |
+| Wifi Dongle | Let the Pi connect to the internet | 5.02 | [AliExpress](https://aliexpress.com) |
+| | | | |
+| **Total** | Slightly over - but the Pi is rembursed anyway | **66.54** | |
+
+
+Somehow doesnt add up either, as I paid $22.18 for the Aliexpress things, and yet it adds to $22.71 here. But it matches the invoices.
