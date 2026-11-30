@@ -2,7 +2,7 @@
 
 This is a cheap Smarthome Controller and Dashboard. It originally was going to be something else. See [old README](old/README_old.md)
 
-It fits fully within a $65 budget. (again see [old README](old/README_old.md), as it was originally meant to be much more featured, but only got funding for $65, instead of the full $100 so had to adapt)
+Redesigned to fit in a $65 budget. (again see [old README](old/README_old.md), as it was originally meant to be much more featured, but only got funding for $65, instead of the full $100 so had to adapt). Was also originally also going to run the Eink screen directly off the Pi, but it seems much easier to just find another ESP32 and do it off that, so I am temporarily taking that path. In the future will probably redesign to be a much better seperate low power display. 
 
 ## Parts
 
@@ -33,3 +33,11 @@ It uses a 4.2" WeAct Epaper screen to show data whilst using minimal power and o
 
 
 Somehow doesnt add up either, as I paid $22.18 for the Aliexpress things, and yet it adds to $22.71 here. But it matches the invoices.
+
+Will also need an ESP32 if you want to follow this repository, as I decided after ordering things it was easier.
+
+### If you are bored enough to try Eink directly on the Pi
+
+Was looking at it and whilst I'm fine editing the boot configuration, it got to the step where I would have to edit a lightweight linux base, add in the python dependencies, find a lightweight screen library that would work, all whilst ideally taking up as little memory as possible.
+
+So whilst its possible, I don't have the time currently. And to be honest, a seperate battery powered Eink display could be more useful.
