@@ -1,5 +1,5 @@
 name: "E-Paper Dashboard"
-version: "1.0.0"
+version: "1.0.1"
 slug: "epaper_dashboard"
 description: "Displays Home Assistant stats on the WeAct 4.2 e-paper screen"
 arch:
@@ -9,6 +9,9 @@ startup: application
 boot: auto
 init: false
 homeassistant_api: true
+gpio: true
+map:
+  - share:rw
 devices:
   - /dev/spidev0.0
-  - /dev/gpiomem
+  - /dev/gpiochip0
