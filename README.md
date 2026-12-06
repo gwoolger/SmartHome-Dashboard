@@ -6,9 +6,21 @@ Redesigned to fit in a $65 budget. (again see [old README](old/README_old.md), a
 
 ## The Code
 
-Will run some sort of lightweight python script, in a container so it can work as a home assistant add on. Will have to edit haos configs so it can access the gpios pins and use SPI.
+### The Code.
 
-Started looking at it, and it should be doable, if rather painful and tedious to implement.
+If it is being run on Pi OS, then only the python files are needed - though he correct unedited driver may also be needed.
+
+Currently it shows the date, and readings from the Pi, but could easily be changed to show other sensor values.
+
+### The HAOS add-on.
+
+So the way it's structured, the files in main need to be put into the local_apps folder in home assistant under the epaper_dashboard directory.
+
+Similarly the files in main need to go in an epaper_dashboard directory, but this time in the share directory. This is so the code can be easily updated without a long recompile of the docker dependencies.
+
+### How to use the HAOS add-on
+
+Once the files have been moved to the correct places, the app should appear in the install apps page in home assistant under Local Apps. Then you just click install and it should work.
 
 ## Parts
 
@@ -40,4 +52,4 @@ It uses a 4.2" WeAct Epaper screen to show data whilst using minimal power and o
 
 Somehow doesnt add up either, as I paid $22.18 for the Aliexpress things, and yet it adds to $22.71 here. But it matches the invoices.
 
-Will also need an ESP32 if you want to follow this repository, as I decided after ordering things it was easier.
+Also turned out the WiFi dongle wasn't actually driver free - even though it very clearly said it was, so wouldnt work on the Pi. fun times.
