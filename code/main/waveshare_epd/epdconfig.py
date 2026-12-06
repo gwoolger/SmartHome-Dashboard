@@ -26,6 +26,7 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 # THE SOFTWARE.
 #
+# type: ignore
 
 import os
 import logging
@@ -50,14 +51,32 @@ class RaspberryPi:
 
     def __init__(self):
         import spidev
-        import gpiozero
-        
+        import gpiod
+
+        chip = gpiod.Chip('/dev/gpiochip0')
+
+        class _OutPin:
+            def __init__(self, pin):
+                self._line = chip.get_line(pin)
+                self._line.request(consumer="epd", type=gpiod.LINE_REQ_DIR_OUT, default_vals=[0])
+            def on(self): self._line.set_value(1)
+            def off(self): self._line.set_value(0)
+            def close(self): self._line.release()
+
+        class _InPin:
+            def __init__(self, pin):
+                self._line = chip.get_line(pin)
+                self._line.request(consumer="epd", type=gpiod.LINE_REQ_DIR_IN)
+            @property
+            def value(self): return self._line.get_value()
+            def close(self): self._line.release()
+
         self.SPI = spidev.SpiDev()
-        self.GPIO_RST_PIN    = gpiozero.LED(self.RST_PIN)
-        self.GPIO_DC_PIN     = gpiozero.LED(self.DC_PIN)
-        # self.GPIO_CS_PIN     = gpiozero.LED(self.CS_PIN)
-        self.GPIO_PWR_PIN    = gpiozero.LED(self.PWR_PIN)
-        self.GPIO_BUSY_PIN   = gpiozero.Button(self.BUSY_PIN, pull_up = False)
+        self.GPIO_RST_PIN    = _OutPin(self.RST_PIN)
+        self.GPIO_DC_PIN     = _OutPin(self.DC_PIN)
+        self.GPIO_PWR_PIN    = _OutPin(self.PWR_PIN)
+        self.GPIO_BUSY_PIN   = _InPin(self.BUSY_PIN)
+
 
         
 

@@ -26,12 +26,12 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 # THE SOFTWARE.
 #
-
+# type: ignore
 
 import logging
 from . import epdconfig
 from PIL import Image
-import RPi.GPIO as GPIO
+# import RPi.GPIO as GPIO               # REAL nice this is there when compiling for HAOS
 
 # Display resolution
 EPD_WIDTH  = 400

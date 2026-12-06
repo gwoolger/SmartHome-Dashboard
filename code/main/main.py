@@ -8,6 +8,10 @@ from datetime import datetime
 from PIL import Image, ImageDraw, ImageFont
 from waveshare_epd import epd4in2_V2
 
+from datetime import datetime
+print(f"\n==================== STARTING EPAPER DASHBOARD ({datetime.now().strftime('%H:%M:%S')}) ====================", flush=True)
+
+
 font_path = os.path.join(os.path.dirname(os.path.realpath(__file__)), 'Font.ttc')
 
 def get_ha(entity_id):

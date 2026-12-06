@@ -1,5 +1,5 @@
 name: "E-Paper Dashboard"
-version: "1.0.2"
+version: "1.0.3"
 slug: "epaper_dashboard"
 description: "Displays Home Assistant stats on the WeAct 4.2 e-paper screen"
 arch:

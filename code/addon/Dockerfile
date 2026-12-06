@@ -1,4 +1,4 @@
-FROM debian:trixie-slim
+FROM debian:bookworm-slim
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     python3 \
@@ -6,8 +6,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     python3-requests \
     python3-numpy \
     python3-spidev \
-    python3-gpiozero \
-    python3-rpi.gpio \
+    python3-libgpiod \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /share/epaper_dashboard
