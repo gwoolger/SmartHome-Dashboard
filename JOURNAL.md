@@ -818,3 +818,10 @@ But did get a epaper dashboard working soley off the Pi running HAOS.
 (mabye wrote a bit too much for this session).
 
 Oh and I also coded a fair bit, and was messing around with the github repo.
+
+Just a lightly spike ram usage chart
+![haos ram usage panel](https://halflife.hackclub-assets.com/sessions/QXCoV5Opaf2tVWRHLncynf97ZTE9HKDO/b00430ebd5831429838c7b8ba05d1aa35fc5fbe334bdd42997e129a7d94c28e8.png)
+
+And temp (start is bumpy at idle, the flat as unplugged, then all over the place due to the bootlooping etc, then flat as unplugged again, then jumping around a bit as having to build the addon still)
+
+![temps chart](https://halflife.hackclub-assets.com/sessions/QXCoV5Opaf2tVWRHLncynf97ZTE9HKDO/27a8a4d15126d8a78875c25392e7dde9f98865425ec990db9e20762305ec319f.png)
