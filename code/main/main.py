@@ -6,7 +6,7 @@ import random
 import requests
 from datetime import datetime
 from PIL import Image, ImageDraw, ImageFont
-from code.main.waveshare_epd import epd4in2_V2
+from waveshare_epd import epd4in2_V2
 
 font_path = os.path.join(os.path.dirname(os.path.realpath(__file__)), 'Font.ttc')
 
