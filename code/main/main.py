@@ -48,7 +48,7 @@ def draw_screen(epd):
     out_temp = weather.get("attributes", {}).get("temperature", "--")
     cpu_temp = get_ha("sensor.system_monitor_processor_temperature").get("state", "N/A")
     ram = get_ha("sensor.system_monitor_memory_usage").get("state", "N/A")
-    uptime = get_ha("sensor.uptime").get("state", "N/A")
+    uptime = get_ha("sensor.system_monitor_uptime").get("state", "N/A")
 
     # Day & Weather
     draw.text((15, 10), now.strftime("%A, %d %b"), font=f_big, fill=0)
