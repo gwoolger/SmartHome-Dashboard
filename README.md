@@ -4,6 +4,16 @@ This is a cheap Smarthome Controller and Dashboard. It originally was going to b
 
 Redesigned to fit in a $65 budget. (again see [old README](old/README_old.md), as it was originally meant to be much more featured, but only got funding for $65, instead of the full $100 so had to adapt). Was also originally also going to run the Eink screen directly off another esp32, but that seems too basic especially with ESPhome, so I'm planning to stick with just the pi running haos and try to make an add on for it. (means a whole docker build etc)
 
+## The PCB
+
+There is also a PCB in the /hardware folder. It is fairly redundant, as mainly just connects the Pi GPIO's and a temp sensor via I2C.
+
+![pcb](images/pcb.png)
+
+![schematic](images/schematic_v2.png)
+
+![PCB layout with routing](images/routing.png)
+
 ## The Code
 
 ### The Code.
@@ -44,9 +54,10 @@ It uses a 4.2" WeAct Epaper screen to show data whilst using minimal power and o
 | Micro SD Card | Storing the OS | 13.77 | [Amazon](https://amazon.co.uk) |
 | | | | |
 | Eink screen | Show data | 13.26 | [AliExpress](https://aliexpress.com) |
-| Shipping | was cheaper to buy a non choice screen + shipping than choice | 4.43 | |
 | Wifi Dongle | Let the Pi connect to the internet | 5.02 | [AliExpress](https://aliexpress.com) |
+| Shipping | was cheaper to buy a non choice screen + shipping than choice | 4.43 | |
 | | | | |
+
 | **Total** | Slightly over - but the Pi is rembursed anyway | **66.54** | |
 
 
