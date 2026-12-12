@@ -36,31 +36,32 @@ Once the files have been moved to the correct places, the app should appear in t
 
 ![Rpi3b](images/rpi3b.jpg)
 
-It uses a Pi 3B, as it is the cheapest supported Pi for Home Assistant. And it is also still a fairly good SBC. Have gone with a Netac 64gb Micro SD card from Amazon, so I'm certain its not a fake, but any decent size Micro SD card would work - I think HAOS calls for 32gb+. Have also picked up a Wifi Dongle, as the downside of the Pi 3B is that it has absolutely rubbish built in Wifi.
+It uses a Pi 3B, as it is the cheapest supported Pi for Home Assistant. And it is also still a fairly good SBC. Have gone with a Netac 64gb Micro SD card from Amazon, so I'm certain its not a fake, but any decent size Micro SD card would work - I think HAOS calls for 32gb+.
 
 ![eink](images/eink.png)
 
-It uses a 4.2" WeAct Epaper screen to show data whilst using minimal power and overhead on the Pi. I will probably code a docker addon to display this data directly from the SPI pins on the Pi.
-
+It uses a 4.2" WeAct Epaper screen to show data whilst using minimal power and overhead on the Pi.
 ## BOM
-
 
 
 | Item | Description | Price ($) | Link |
 | :--- | :--- | :--- | :--- |
-| RPi 3b | Controlling Everything | 26.20 | [CeX](https://webuy.com) |
-| Shipping | CeX flat fee of £2.95 | 3.86 | |
+| RPi 3B 1GB | Controlling Everything | 25.84 | [CeX](https://uk.webuy.com/product-detail/?id=SDESRASPI3B) |
+| Shipping | CeX shipping | 3.81 | |
 | | | | |
-| Micro SD Card | Storing the OS | 13.77 | [Amazon](https://amazon.co.uk) |
+| MicroSD Card | Storing the OS | 13.77 | [Amazon](https://amazon.co.uk) |
 | | | | |
-| Eink screen | Show data | 13.26 | [AliExpress](https://aliexpress.com) |
-| Wifi Dongle | Let the Pi connect to the internet | 5.02 | [AliExpress](https://aliexpress.com) |
-| Shipping | was cheaper to buy a non choice screen + shipping than choice | 4.43 | |
+| E-ink Screen (4.2") | Displaying Data | 16.79 | [AliExpress](https://www.aliexpress.com/item/1005009677805398.html) |
+| Shipping | E-paper screen shipping | 4.32 | |
 | | | | |
+| PCB | Custom circuit board | 4.10 | [JLCPCB](https://jlcpcb.com) |
+| Shipping | JLCPCB shipping Deal | -1.50 | |
+| | | | |
+| **Total** | | **$67.13** | |
 
-| **Total** | Slightly over - but the Pi is rembursed anyway | **66.54** | |
 
+Originally I also ordered a WiFi dongle, which was meant to be driver free - as the Wifi on the Pi 3B is pretty bad, but it turns out it wasnt driver free, so it wouldn't work on it.
 
-Somehow doesnt add up either, as I paid $22.18 for the Aliexpress things, and yet it adds to $22.71 here. But it matches the invoices.
+[BOM.csv](BOM.csv)
 
-Also turned out the WiFi dongle wasn't actually driver free - even though it very clearly said it was, so wouldnt work on the Pi. fun times.
+My [purchased BOM](BOM_what_I_purchased.csv)
