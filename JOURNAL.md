@@ -924,7 +924,7 @@ I think the project is now finished (again)
 # just a rant lol
 # literally just trying to figure out what to do.
 
-Messaged in the #half-life-help thing and didnt get a useful response, and as the designs close in a day or so, just wanted to actually look at my options for now.
+As the designs close in a day or so, just wanted to actually look at my options for now.
 
 The review piece
 
