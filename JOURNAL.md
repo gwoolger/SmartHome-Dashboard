@@ -961,7 +961,7 @@ Also how many projects exist with an esp32 and an eink screen? like its gotta li
 
 **So it is by far not a SIMPLE PROJECT.**
 
-or low on "overall complexity" lol. Mabye u should have a go at making a custom HAOS addon. Granted the hardware is simple wiring. But the HAOS addon is firmware to control it. AND THUS COUNTS AS HARDWARE AS WELL.
+[deleted some of the rant here]
 
 And also most of the code is in the design week, due to the funding being messed up etc, and me effectively having to redesign it.
 
@@ -979,3 +979,5 @@ Can technically drop down a tier, but have no clue what issues that will cause a
 So I plan to just drop the tier from T2 to T1. Actually giving up on this project. Want to move on to just finishing my build, but cant as I want to get this bloddy design week approved properly first.
 
 Really should count as more given the time I've put in to try and shape this project into some changing goalposts that keep moving.
+
+But will wait for an org response in half-life-help before I do anything, as it is my last submission, and otherwise it would get rejected.
