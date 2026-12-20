@@ -6,7 +6,7 @@ Redesigned to fit in a $65 budget. (again see [old README](old/README_old.md), a
 
 ## The PCB
 
-There is also a PCB in the /hardware folder. It is fairly redundant, as mainly just connects the Pi GPIO's and a temp sensor via I2C.
+There is also a PCB in the /hardware folder. It is a specialised Pi HAT (Hardware Attached on Top) which connects the Pi GPIO's to both the screen, and an I2C interface, which could be used for anything, but I have currently got it setup for a temp sensor (Not included in BOM as optional). And they all connect without wires, reducing the mess a lot.
 
 ![pcb](images/pcb.png)
 
